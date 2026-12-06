@@ -17,15 +17,17 @@ public class RedQ1 {
     int index = 0;
 
     while (head != null) {
-        if (index % 2 != 0) {
-            sum += head.val;
+        if (index % 2 == 1) {
+            sum += head.data;
         }
 
         head = head.next;
         index++;
     }
-    // Time complexity: O(n), where n is the number of nodes in the linked list. complexity: O(1).
 
     return sum;
 }
+    // Time complexity: O(n), where n is the number of nodes in the linked list. complexity: O(1).
+
+  
 }
